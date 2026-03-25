@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AuraByte — Terms & Conditions</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=DM+Serif+Display&display=swap');
+
+  :root {
+    --bg: #0f0f0f;
+    --surface: #1a1a1a;
+    --border: #2a2a2a;
+    --accent: #ff6b35;
+    --text: #e8e8e8;
+    --muted: #888;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  header {
+    border-bottom: 1px solid var(--border);
+    padding: 28px 40px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .logo {
+    width: 36px; height: 36px;
+    background: var(--accent);
+    border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'DM Serif Display', serif;
+    font-size: 18px;
+    color: white;
+  }
+
+  .brand { font-size: 18px; font-weight: 600; letter-spacing: -0.3px; }
+
+  .lang-switch {
+    margin-left: auto;
+    display: flex; gap: 8px;
+  }
+
+  .lang-btn {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    color: var(--muted);
+    padding: 6px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    transition: all 0.2s;
+  }
+
+  .lang-btn.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: white;
+  }
+
+  .container {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 60px 40px 100px;
+  }
+
+  .page-title {
+    font-family: 'DM Serif Display', serif;
+    font-size: 42px;
+    line-height: 1.15;
+    margin-bottom: 8px;
+  }
+
+  .updated {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 48px;
+  }
+
+  .toc {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px 28px;
+    margin-bottom: 48px;
+  }
+
+  .toc-title {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--muted);
+    margin-bottom: 14px;
+  }
+
+  .toc a {
+    display: block;
+    color: var(--text);
+    text-decoration: none;
+    padding: 5px 0;
+    font-size: 14px;
+    border-bottom: 1px solid var(--border);
+    transition: color 0.2s;
+  }
+
+  .toc a:last-child { border-bottom: none; }
+  .toc a:hover { color: var(--accent); }
+
+  .toc a span {
+    color: var(--accent);
+    margin-right: 10px;
+    font-size: 12px;
+  }
+
+  section {
+    margin-bottom: 48px;
+    scroll-margin-top: 20px;
+  }
+
+  h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 24px;
+    margin-bottom: 16px;
+    color: var(--text);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  h2 .num {
+    background: var(--accent);
+    color: white;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 8px;
+    border-radius: 4px;
+  }
+
+  p { color: #c8c8c8; margin-bottom: 12px; }
+
+  ul {
+    list-style: none;
+    padding: 0;
+    margin: 12px 0;
+  }
+
+  ul li {
+    color: #c8c8c8;
+    padding: 6px 0 6px 20px;
+    position: relative;
+  }
+
+  ul li::before {
+    content: '→';
+    color: var(--accent);
+    position: absolute;
+    left: 0;
+    font-size: 12px;
+  }
+
+  .highlight-box {
+    background: var(--surface);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    padding: 16px 20px;
+    margin: 16px 0;
+  }
+
+  .highlight-box p { margin: 0; color: var(--text); }
+
+  .warning-box {
+    background: rgba(255, 107, 53, 0.08);
+    border: 1px solid rgba(255, 107, 53, 0.3);
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin: 16px 0;
+  }
+
+  .warning-box p { margin: 0; color: #ffb89a; font-size: 14px; }
+
+  a { color: var(--accent); }
+
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 32px 40px;
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px;
+  }
+
+  .lang-content { display: none; }
+  .lang-content.active { display: block; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">A</div>
+  <span class="brand">AuraByte</span>
+  <div class="lang-switch">
+    <button class="lang-btn active" onclick="setLang('en')">EN</button>
+    <button class="lang-btn" onclick="setLang('tr')">TR</button>
+  </div>
+</header>
+
+<!-- ENGLISH -->
+<div id="en" class="lang-content active">
+<div class="container">
+  <h1 class="page-title">Terms & Conditions</h1>
+  <p class="updated">Last updated: March 2026</p>
+
+  <div class="toc">
+    <div class="toc-title">Contents</div>
+    <a href="#en-1"><span>01</span>Acceptance of Terms</a>
+    <a href="#en-2"><span>02</span>Description of Service</a>
+    <a href="#en-3"><span>03</span>User Accounts</a>
+    <a href="#en-4"><span>04</span>Subscriptions & Payments</a>
+    <a href="#en-5"><span>05</span>Medical Disclaimer</a>
+    <a href="#en-6"><span>06</span>Prohibited Conduct</a>
+    <a href="#en-7"><span>07</span>Intellectual Property</a>
+    <a href="#en-8"><span>08</span>Limitation of Liability</a>
+    <a href="#en-9"><span>09</span>Termination</a>
+    <a href="#en-10"><span>10</span>Contact</a>
+  </div>
+
+  <div class="highlight-box">
+    <p>By downloading or using AuraByte, you agree to these Terms. Please read them carefully before using the app.</p>
+  </div>
+
+  <section id="en-1">
+    <h2><span class="num">01</span>Acceptance of Terms</h2>
+    <p>By accessing or using AuraByte ("the App"), you agree to be bound by these Terms and Conditions. If you do not agree to these terms, do not use the App. These terms apply to all users including free and paid subscribers.</p>
+  </section>
+
+  <section id="en-2">
+    <h2><span class="num">02</span>Description of Service</h2>
+    <p>AuraByte provides a food tracking and nutrition management platform including:</p>
+    <ul>
+      <li>Calorie and macro nutrient tracking</li>
+      <li>AI-powered food photo analysis (via Google Gemini)</li>
+      <li>Barcode scanning for packaged foods</li>
+      <li>Water intake tracking</li>
+      <li>Weekly progress reports and health insights</li>
+      <li>Premium features available via subscription</li>
+    </ul>
+  </section>
+
+  <section id="en-3">
+    <h2><span class="num">03</span>User Accounts</h2>
+    <p>To use AuraByte, you must create an account via Google Sign-In or Apple Sign-In. You are responsible for:</p>
+    <ul>
+      <li>Maintaining the security of your account</li>
+      <li>All activity that occurs under your account</li>
+      <li>Providing accurate information including body metrics</li>
+      <li>Notifying us of any unauthorized use</li>
+    </ul>
+    <p>You must be at least 13 years old to create an account. Users between 13 and 18 must have parental consent.</p>
+  </section>
+
+  <section id="en-4">
+    <h2><span class="num">04</span>Subscriptions & Payments</h2>
+    <p>AuraByte offers both a free tier and premium subscription plans. Subscriptions are processed through Apple App Store or Google Play Store.</p>
+    <ul>
+      <li>Subscriptions automatically renew unless cancelled at least 24 hours before the end of the current period</li>
+      <li>You can manage and cancel subscriptions in your device's App Store settings</li>
+      <li>Refunds are subject to Apple App Store and Google Play Store refund policies</li>
+      <li>Prices may change with notice provided in advance</li>
+    </ul>
+    <p>New users receive 5 free AI credits upon registration. These credits do not expire and do not carry monetary value.</p>
+  </section>
+
+  <section id="en-5">
+    <h2><span class="num">05</span>Medical Disclaimer</h2>
+    <div class="warning-box">
+      <p>⚠️ AuraByte is not a medical device and does not provide medical advice. All nutritional information, calorie estimates, and health insights are for informational purposes only and should not replace professional medical or dietary advice.</p>
+    </div>
+    <p>Consult a qualified healthcare professional before making significant changes to your diet, especially if you have any medical conditions. AuraByte is not responsible for any health outcomes resulting from use of the App.</p>
+  </section>
+
+  <section id="en-6">
+    <h2><span class="num">06</span>Prohibited Conduct</h2>
+    <p>You agree not to:</p>
+    <ul>
+      <li>Use the App for any unlawful purpose</li>
+      <li>Upload harmful, offensive, or inappropriate content</li>
+      <li>Attempt to reverse engineer or compromise the App</li>
+      <li>Share your account with others</li>
+      <li>Use automated tools to scrape or access the App</li>
+      <li>Misrepresent your identity or affiliation</li>
+    </ul>
+  </section>
+
+  <section id="en-7">
+    <h2><span class="num">07</span>Intellectual Property</h2>
+    <p>AuraByte and its original content, features, and functionality are owned by AuraByte and are protected by applicable intellectual property laws. You retain ownership of the content you create (meal logs, photos), but grant us a license to process it to provide the service.</p>
+  </section>
+
+  <section id="en-8">
+    <h2><span class="num">08</span>Limitation of Liability</h2>
+    <p>To the maximum extent permitted by law, AuraByte shall not be liable for any indirect, incidental, special, or consequential damages arising from your use of the App. Our total liability shall not exceed the amount you paid for the App in the 12 months prior to the claim.</p>
+  </section>
+
+  <section id="en-9">
+    <h2><span class="num">09</span>Termination</h2>
+    <p>You may delete your account at any time via Settings → Account → Delete Account. We may terminate or suspend your account for violations of these Terms. Upon termination, your right to use the App ceases and your data will be deleted in accordance with our Privacy Policy.</p>
+  </section>
+
+  <section id="en-10">
+    <h2><span class="num">10</span>Contact</h2>
+    <p>For questions about these Terms:</p>
+    <ul>
+      <li>Email: <a href="mailto:legal@aurabyte.app">legal@aurabyte.app</a></li>
+    </ul>
+    <p>We reserve the right to update these Terms. Continued use of the App after changes constitutes acceptance of the new Terms.</p>
+  </section>
+</div>
+</div>
+
+<!-- TURKISH -->
+<div id="tr" class="lang-content">
+<div class="container">
+  <h1 class="page-title">Kullanım Koşulları</h1>
+  <p class="updated">Son güncelleme: Mart 2026</p>
+
+  <div class="toc">
+    <div class="toc-title">İçindekiler</div>
+    <a href="#tr-1"><span>01</span>Koşulların Kabulü</a>
+    <a href="#tr-2"><span>02</span>Hizmet Tanımı</a>
+    <a href="#tr-3"><span>03</span>Kullanıcı Hesapları</a>
+    <a href="#tr-4"><span>04</span>Abonelikler ve Ödemeler</a>
+    <a href="#tr-5"><span>05</span>Tıbbi Sorumluluk Reddi</a>
+    <a href="#tr-6"><span>06</span>Yasaklanan Davranışlar</a>
+    <a href="#tr-7"><span>07</span>Fikri Mülkiyet</a>
+    <a href="#tr-8"><span>08</span>Sorumluluk Sınırlaması</a>
+    <a href="#tr-9"><span>09</span>Fesih</a>
+    <a href="#tr-10"><span>10</span>İletişim</a>
+  </div>
+
+  <div class="highlight-box">
+    <p>AuraByte'ı indirerek veya kullanarak bu Koşulları kabul etmiş olursunuz. Uygulamayı kullanmadan önce lütfen dikkatlice okuyun.</p>
+  </div>
+
+  <section id="tr-1">
+    <h2><span class="num">01</span>Koşulların Kabulü</h2>
+    <p>AuraByte'a ("Uygulama") erişerek veya kullanarak bu Kullanım Koşullarına uymayı kabul etmiş olursunuz. Bu koşulları kabul etmiyorsanız Uygulamayı kullanmayın. Bu koşullar, ücretsiz ve ücretli aboneler dahil tüm kullanıcılar için geçerlidir.</p>
+  </section>
+
+  <section id="tr-2">
+    <h2><span class="num">02</span>Hizmet Tanımı</h2>
+    <p>AuraByte, aşağıdakileri içeren bir yiyecek takip ve beslenme yönetim platformu sunar:</p>
+    <ul>
+      <li>Kalori ve makro besin takibi</li>
+      <li>Yapay zeka destekli yiyecek fotoğrafı analizi (Google Gemini aracılığıyla)</li>
+      <li>Paketli gıdalar için barkod tarama</li>
+      <li>Su tüketimi takibi</li>
+      <li>Haftalık ilerleme raporları ve sağlık içgörüleri</li>
+      <li>Abonelik yoluyla sunulan premium özellikler</li>
+    </ul>
+  </section>
+
+  <section id="tr-3">
+    <h2><span class="num">03</span>Kullanıcı Hesapları</h2>
+    <p>AuraByte'ı kullanmak için Google veya Apple ile hesap oluşturmanız gerekmektedir. Şunlardan sorumlusunuz:</p>
+    <ul>
+      <li>Hesabınızın güvenliğini sağlamak</li>
+      <li>Hesabınız altında gerçekleşen tüm etkinlikler</li>
+      <li>Vücut metrikleri dahil doğru bilgi sağlamak</li>
+      <li>Yetkisiz kullanımı bize bildirmek</li>
+    </ul>
+    <p>Hesap oluşturmak için en az 13 yaşında olmalısınız. 13-18 yaş arası kullanıcıların ebeveyn onayı gereklidir.</p>
+  </section>
+
+  <section id="tr-4">
+    <h2><span class="num">04</span>Abonelikler ve Ödemeler</h2>
+    <p>AuraByte hem ücretsiz hem de premium abonelik planları sunmaktadır. Abonelikler Apple App Store veya Google Play Store üzerinden işlenir.</p>
+    <ul>
+      <li>Abonelikler, mevcut dönemin bitiminden en az 24 saat önce iptal edilmedikçe otomatik olarak yenilenir</li>
+      <li>Abonelikleri cihazınızın App Store ayarlarından yönetip iptal edebilirsiniz</li>
+      <li>İadeler Apple App Store ve Google Play Store iade politikalarına tabidir</li>
+      <li>Fiyatlar önceden bildirimle değişebilir</li>
+    </ul>
+    <p>Yeni kullanıcılar kayıt sırasında 5 ücretsiz yapay zeka kredisi alır. Bu krediler sona ermez ve parasal değer taşımaz.</p>
+  </section>
+
+  <section id="tr-5">
+    <h2><span class="num">05</span>Tıbbi Sorumluluk Reddi</h2>
+    <div class="warning-box">
+      <p>⚠️ AuraByte bir tıbbi cihaz değildir ve tıbbi tavsiye sunmamaktadır. Tüm beslenme bilgileri, kalori tahminleri ve sağlık içgörüleri yalnızca bilgilendirme amaçlıdır ve profesyonel tıbbi veya diyetisyen tavsiyesinin yerini tutmaz.</p>
+    </div>
+    <p>Özellikle herhangi bir sağlık durumunuz varsa, diyetinizde önemli değişiklikler yapmadan önce nitelikli bir sağlık uzmanına danışın. AuraByte, Uygulamanın kullanımından kaynaklanan sağlık sonuçlarından sorumlu değildir.</p>
+  </section>
+
+  <section id="tr-6">
+    <h2><span class="num">06</span>Yasaklanan Davranışlar</h2>
+    <p>Aşağıdakileri yapmamayı kabul edersiniz:</p>
+    <ul>
+      <li>Uygulamayı herhangi bir yasadışı amaçla kullanmak</li>
+      <li>Zararlı, saldırgan veya uygunsuz içerik yüklemek</li>
+      <li>Uygulamayı tersine mühendislik yapmak veya tehlikeye atmak</li>
+      <li>Hesabınızı başkalarıyla paylaşmak</li>
+      <li>Uygulamaya erişmek için otomatik araçlar kullanmak</li>
+      <li>Kimliğinizi veya bağlantınızı yanlış beyan etmek</li>
+    </ul>
+  </section>
+
+  <section id="tr-7">
+    <h2><span class="num">07</span>Fikri Mülkiyet</h2>
+    <p>AuraByte ve özgün içeriği, özellikleri ve işlevselliği AuraByte'a aittir ve ilgili fikri mülkiyet yasalarıyla korunmaktadır. Oluşturduğunuz içeriğin (öğün kayıtları, fotoğraflar) sahipliği size aittir; ancak hizmeti sunmak için bunları işlememiz için bize lisans verirsiniz.</p>
+  </section>
+
+  <section id="tr-8">
+    <h2><span class="num">08</span>Sorumluluk Sınırlaması</h2>
+    <p>Yasaların izin verdiği azami ölçüde, AuraByte; Uygulamanın kullanımından kaynaklanan dolaylı, tesadüfi, özel veya sonuç niteliğindeki zararlardan sorumlu tutulamaz. Toplam sorumluluğumuz, talep öncesindeki 12 ay içinde Uygulama için ödediğiniz tutarı aşamaz.</p>
+  </section>
+
+  <section id="tr-9">
+    <h2><span class="num">09</span>Fesih</h2>
+    <p>Hesabınızı istediğiniz zaman Ayarlar → Hesap → Hesabı Sil yoluyla silebilirsiniz. Bu Koşulları ihlal etmeniz durumunda hesabınızı askıya alabilir veya silebiliriz. Fesih durumunda Uygulamayı kullanma hakkınız sona erer ve verileriniz Gizlilik Politikamıza uygun şekilde silinir.</p>
+  </section>
+
+  <section id="tr-10">
+    <h2><span class="num">10</span>İletişim</h2>
+    <p>Bu Koşullara ilişkin sorularınız için:</p>
+    <ul>
+      <li>E-posta: <a href="mailto:legal@aurabyte.app">legal@aurabyte.app</a></li>
+    </ul>
+    <p>Bu Koşulları güncelleme hakkımızı saklı tutarız. Değişikliklerin ardından Uygulamayı kullanmaya devam etmeniz yeni Koşulları kabul ettiğiniz anlamına gelir.</p>
+  </section>
+</div>
+</div>
+
+<footer>
+  © 2026 AuraByte. All rights reserved. / Tüm hakları saklıdır.
+</footer>
+
+<script>
+function setLang(lang) {
+  document.querySelectorAll('.lang-content').forEach(el => el.classList.remove('active'));
+  document.querySelectorAll('.lang-btn').forEach(el => el.classList.remove('active'));
+  document.getElementById(lang).classList.add('active');
+  event.target.classList.add('active');
+}
+</script>
+</body>
+</html>
